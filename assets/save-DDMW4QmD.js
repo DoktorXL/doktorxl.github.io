@@ -1,0 +1,1 @@
+function e(e,t){let n=URL.createObjectURL(e),r=document.createElement(`a`);r.href=n,r.download=t,document.body.appendChild(r),r.click(),r.remove(),setTimeout(()=>URL.revokeObjectURL(n),6e4)}function t(e){return e<1048576?Math.max(1,Math.round(e/1024)).toLocaleString(`tr-TR`)+` KB`:(e/1048576).toLocaleString(`tr-TR`,{maximumFractionDigits:1})+` MB`}export{e as n,t};

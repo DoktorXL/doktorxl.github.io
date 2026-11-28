@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/ozcancelik/ema-lightning-web",
+  "revision": "a9a688b19badc36486cdc2444ba957bc63ac860e",
+  "files": [
+    {
+      "name": "text.onnx",
+      "bytes": 4806400,
+      "sha256": "ad5d4885b5d218f63d976a6e562334ea0194aec54847a6c6482d328e784089f0"
+    },
+    {
+      "name": "sound.onnx",
+      "bytes": 18120655,
+      "sha256": "958364217360cecaa92dc5ff2170d19f3c9f6995fd5e61241ea4068971a46a59"
+    },
+    {
+      "name": "decoder.onnx",
+      "bytes": 12031945,
+      "sha256": "396c06a8e5711fd40bfd2c3f4f33851feb2ad07a86485833844e0ae8ff637b17"
+    },
+    {
+      "name": "normalizer.wasm",
+      "bytes": 1211738,
+      "sha256": "2614bcf15b4546249d49474c029420a4a611daf9e9a0c596cc852bd16cdecc89"
+    },
+    {
+      "name": "meta.json",
+      "bytes": 357,
+      "sha256": "76627201405723633f5319a208ed7dea63c42acbf3ca997671bccdca9d9186b2"
+    }
+  ]
+}

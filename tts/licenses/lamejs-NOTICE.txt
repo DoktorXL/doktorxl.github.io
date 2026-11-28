@@ -1,0 +1,25 @@
+MP3 export in Dr.X Tools
+
+@breezystack/lamejs 1.2.7, a JavaScript port of the LAME MP3 encoder.
+Original author: Alex Zhukov; LAME project contributors; fork contributors.
+https://lame.sourceforge.io/
+https://github.com/gideonstele/lamejs
+
+The npm package declares LGPL-3.0. Its original license notice is preserved in
+lamejs-upstream-LICENSE.txt; complete LGPL-3.0 and GPL-3.0 texts are supplied here.
+
+The library is used UNMODIFIED, served as an independently replaceable ES module:
+/tts/lamejs-1.2.7/lamejs.js
+It is imported dynamically only when the user requests MP3 export. It is not
+compiled into the Dr.X Tools application or its workers. An interface-compatible
+replacement at that URL is used without rebuilding the application.
+
+Corresponding source, including the library's build files, is supplied locally:
+/tts/lamejs-1.2.7/source.tar.gz
+Exact upstream git revision from the npm package metadata:
+1fb0ef5fa177413107e2e107d054a9b994e3f79c
+https://github.com/gideonstele/lamejs/tree/1fb0ef5fa177413107e2e107d054a9b994e3f79c
+
+The separate Dr.X Tools application retains its own terms. This distribution does
+not restrict modification/relinking of the LGPL library or reverse engineering
+needed to debug modifications to that library.

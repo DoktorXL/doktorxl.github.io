@@ -1,0 +1,31 @@
+Dr.X Tools — Seslendirme
+Integrated 2026-10-23; upstream revision a9a688b19badc36486cdc2444ba957bc63ac860e.
+
+Sources:
+https://github.com/canberk7/ema-lightning
+https://huggingface.co/canberkkkkkk/ema-lightning
+https://github.com/ozcancelik/ema-lightning-web
+https://github.com/erdemtuna/normalizer-tr
+https://github.com/microsoft/onnxruntime
+
+EMA Lightning weights and the browser engine: Apache-2.0.
+normalizer-tr by Erdem Tuna: Apache-2.0.
+See Apache-2.0.txt, ema-lightning-web-NOTICE.txt and
+normalizer-tr-THIRD_PARTY_NOTICES.md for the preserved upstream notices.
+ONNX Runtime 1.30.0 by Microsoft: MIT; see onnxruntime-MIT.txt and
+onnxruntime-ThirdPartyNotices.txt.
+
+MP3 export uses @breezystack/lamejs 1.2.7 (LAME port, LGPL-3.0), unmodified,
+separate and lazy-loaded. See lamejs-NOTICE.txt, lamejs-upstream-LICENSE.txt,
+LGPL-3.0.txt and GPL-3.0.txt, and /tts/lamejs-1.2.7/source.tar.gz.
+
+Dr.X Tools modifications to tts.js/normalizer.js:
+- Same-origin pinned runtime and model URLs; versioned Cache Storage.
+- Single-thread runtime in an on-demand dedicated worker.
+- Split WebGPU runtime binary to respect the Cloudflare Static Assets file limit.
+- Partial session initialization cleanup; explicit input/output tensor disposal;
+  normalizer input deallocation in finally; worker termination on cancellation.
+- Integrated tool UI, bounded output, local WAV download and Web Share file sharing.
+The normalization, sentence splitting, frame planning, noise, windowed decoding,
+sample rate and PCM WAV encoding algorithms are retained from the browser engine.
+No upstream demo UI, fonts or visual dependencies are included.
